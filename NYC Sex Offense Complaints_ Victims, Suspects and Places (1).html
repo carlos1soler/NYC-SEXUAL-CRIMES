@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>NYC Sex Offense Complaints: Victims, Suspects and Places</title>
+<style>
+:root{--bg:#f6f4fb;--card:#fff;--ink:#1d1a2b;--mute:#6b6880;--acc:#7b2cbf;--up:#d1495b;--down:#2a9d8f;--track:#ece9f5;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15131f;--card:#1f1c2e;--ink:#f1eefb;--mute:#a09cb8;--acc:#b983ff;--up:#ff6b7d;--down:#4fd1c0;--track:#2c2940}}
+:root[data-theme="dark"]{--bg:#15131f;--card:#1f1c2e;--ink:#f1eefb;--mute:#a09cb8;--acc:#b983ff;--up:#ff6b7d;--down:#4fd1c0;--track:#2c2940}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.4}
+.w{max-width:880px;margin:0 auto;padding:24px 16px 40px}
+header{background:linear-gradient(135deg,#4a1d96,#9b2fae);color:#fff;border-radius:20px;padding:28px 24px}
+header small{opacity:.8;letter-spacing:.12em;text-transform:uppercase;font-size:12px}
+h1{margin:6px 0 4px;font-size:clamp(26px,5vw,38px);line-height:1.1}
+header p{margin:0;opacity:.9}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:14px 0}
+.k{background:var(--card);border-radius:16px;padding:16px}
+.k b{display:block;font-size:30px;color:var(--acc)}
+.k span{color:var(--mute);font-size:13px}
+section{background:var(--card);border-radius:20px;padding:20px;margin-bottom:14px}
+h2{margin:0 0 2px;font-size:19px}
+.sub{color:var(--mute);font-size:13px;margin:0 0 14px}
+.row{display:grid;grid-template-columns:150px 1fr 56px;gap:10px;align-items:center;margin:7px 0;font-size:13px}
+.row .t{background:var(--track);border-radius:6px;height:16px;overflow:hidden}
+.row .t i{display:block;height:100%;background:var(--acc);border-radius:6px}
+.row em{font-style:normal;text-align:right;font-variant-numeric:tabular-nums;font-weight:600}
+.div{display:grid;grid-template-columns:110px 1fr 70px;gap:10px;align-items:center;margin:9px 0;font-size:13px}
+.ax{position:relative;height:22px;background:var(--track);border-radius:6px}
+.ax:before{content:"";position:absolute;left:50%;top:-3px;bottom:-3px;width:2px;background:var(--mute)}
+.ax i{position:absolute;top:0;height:100%}
+.ax .u{left:50%;background:var(--up);border-radius:0 6px 6px 0}
+.ax .d{right:50%;background:var(--down);border-radius:6px 0 0 6px}
+.div em{font-style:normal;font-weight:700;text-align:right}
+.u~em,.pos{color:var(--up)}.neg{color:var(--down)}
+.leg{display:flex;justify-content:space-between;color:var(--mute);font-size:11px;margin:0 70px 0 120px}
+.note{display:flex;gap:10px;align-items:flex-start;font-size:14px}
+.note b{color:var(--acc)}
+.cmp{display:flex;gap:6px;font-size:12px;color:var(--mute);margin-top:4px}
+@media(max-width:520px){.row{grid-template-columns:105px 1fr 48px;font-size:12px}.div{grid-template-columns:80px 1fr 62px}.leg{margin:0 62px 0 90px}}
+.dn{display:flex;gap:18px;align-items:center;flex-wrap:wrap}.dn svg{width:170px;height:170px;transform:rotate(0deg)}.dn circle{fill:none;stroke-width:6}.lg{flex:1;min-width:200px;font-size:13px}.lg div{display:flex;align-items:center;gap:8px;margin:6px 0}.lg i{width:12px;height:12px;border-radius:3px;flex:none}.lg b{margin-left:auto;font-variant-numeric:tabular-nums}.dec{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;font-size:13px}.dec div{background:var(--track);border-radius:10px;padding:8px 10px}.dec b{color:var(--acc)}footer{color:var(--mute);font-size:12px;text-align:center;margin-top:16px}
+</style></head><body><div class="w">
+</head><body><div class="w">
+<header><small>NYC Police Complaints · 2006–2025</small>
+<h1>Who, Where and How Many: Sex Offense Complaints in NYC</h1>
+<p>143,617 complaints: victims, suspects, boroughs, neighborhoods and offense types.</p></header>
+
+<div class="kpis">
+<div class="k"><b>143,617</b><span>total complaints</span></div>
+<div class="k"><b>84.5%</b><span>of victims are female (121.34K)</span></div>
+<div class="k"><b>68%</b><span>of suspects are male (97.71K)</span></div>
+<div class="k"><b>+15.8%</b><span>Queens is up vs. pre-pandemic 2019 (1,618 → 1,874)</span></div>
+</div>
+
+<section><h2>Victims by sex</h2>
+<p class="sub">Count of complaints by victim category (vic_sex)</p>
+<div class="dn">
+<svg viewBox="0 0 42 42" role="img" aria-label="Victim sex donut chart">
+<circle cx="21" cy="21" r="15.9155" stroke="#f4a261" stroke-dasharray="7.18 92.82" stroke-dashoffset="-67.82"/>
+<circle cx="21" cy="21" r="15.9155" stroke="#4aa3ff" stroke-dasharray="8.33 91.67" stroke-dashoffset="-59.49"/>
+<circle cx="21" cy="21" r="15.9155" stroke="var(--acc)" stroke-dasharray="84.49 15.51" stroke-dashoffset="25"/>
+<text x="21" y="22" text-anchor="middle" font-size="6" font-weight="700" fill="var(--ink)">84.5%</text>
+<text x="21" y="27" text-anchor="middle" font-size="3" fill="var(--mute)">female</text></svg>
+<div class="lg">
+<div><i style="background:var(--acc)"></i>F · Female<b>121.34K · 84.49%</b></div>
+<div><i style="background:#4aa3ff"></i>M · Male<b>11.97K · 8.33%</b></div>
+<div><i style="background:#f4a261"></i>E + D · Organizations<b>≈10.3K · ≈7.2%</b></div>
+<div style="color:var(--mute)">E and D are shown combined: the dashboard doesn’t give their separate counts.</div>
+</div></div>
+<p class="sub" style="margin-top:14px">How to read the codes</p>
+<div class="dec"><div><b>F</b> Female</div><div><b>M</b> Male</div><div><b>E</b> PSNY (People of the State of New York)</div><div><b>D</b> Business / Organization</div><div><b>L / U</b> Unknown (some dataset versions)</div></div>
+</section>
+
+<section><h2>Suspects by sex</h2>
+<p class="sub">Count of complaints by suspect category (susp_sex)</p>
+<div class="dn">
+<svg viewBox="0 0 42 42" role="img" aria-label="Suspect sex donut chart">
+<circle cx="21" cy="21" r="15.9155" stroke="#f4a261" stroke-dasharray="8.61 91.39" stroke-dashoffset="-66.39"/>
+<circle cx="21" cy="21" r="15.9155" stroke="#1a237e" stroke-dasharray="23.35 76.65" stroke-dashoffset="-43.04"/>
+<circle cx="21" cy="21" r="15.9155" stroke="#4aa3ff" stroke-dasharray="68.04 31.96" stroke-dashoffset="25"/>
+<text x="21" y="22" text-anchor="middle" font-size="6" font-weight="700" fill="var(--ink)">68%</text>
+<text x="21" y="27" text-anchor="middle" font-size="3" fill="var(--mute)">male</text></svg>
+<div class="lg">
+<div><i style="background:#4aa3ff"></i>M · Male<b>97.71K · 68.04%</b></div>
+<div><i style="background:#1a237e"></i>(null) · Not recorded<b>33.54K · 23.35%</b></div>
+<div><i style="background:#f4a261"></i>U + F · Unknown, Female<b>≈12.4K · ≈8.6%</b></div>
+<div style="color:var(--mute)">U and F are small slices, combined here from the remainder.</div>
+</div></div></section>
+
+<section><h2>Borough change: 2025 vs 2019</h2>
+<p class="sub">Annual complaints (2019 → 2025) and % change</p>
+<div class="div"><span><b>Queens</b></span><div class="ax"><i class="u" style="width:31.6%"></i></div><em class="pos">+15.82%</em></div>
+<div class="div"><span><b>Staten Island</b></span><div class="ax"><i class="u" style="width:9.1%"></i></div><em class="pos">+4.53%</em></div>
+<div class="div"><span><b>Bronx</b></span><div class="ax"><i class="d" style="width:4.4%"></i></div><em class="neg">−2.21%</em></div>
+<div class="div"><span><b>Manhattan</b></span><div class="ax"><i class="d" style="width:19.3%"></i></div><em class="neg">−9.64%</em></div>
+<div class="div"><span><b>Brooklyn</b></span><div class="ax"><i class="d" style="width:47%"></i></div><em class="neg">−23.49%</em></div>
+<div class="leg"><span>← decrease</span><span>increase →</span></div>
+<div class="cmp">Queens 1,618→1,874 · Staten Island 243→254 · Bronx 1,536→1,502 · Manhattan 2,250→2,033 · Brooklyn 2,222→1,700</div>
+</section>
+
+<section><h2>Trend 2006–2025</h2>
+<p class="sub">Complaints per year by borough (approximate values read from the dashboard chart; 2019 and 2025 are exact)</p><svg viewBox="0 0 760 320" role="img" aria-label="Complaints per year by borough, 2006 to 2025" style="width:100%;height:auto;display:block"><line x1="46" x2="746" y1="286" y2="286" stroke="var(--track)"/><text x="40" y="290" text-anchor="end" font-size="11" fill="var(--mute)">0</text><line x1="46" x2="746" y1="231" y2="231" stroke="var(--track)"/><text x="40" y="235" text-anchor="end" font-size="11" fill="var(--mute)">500</text><line x1="46" x2="746" y1="176" y2="176" stroke="var(--track)"/><text x="40" y="180" text-anchor="end" font-size="11" fill="var(--mute)">1,000</text><line x1="46" x2="746" y1="122" y2="122" stroke="var(--track)"/><text x="40" y="126" text-anchor="end" font-size="11" fill="var(--mute)">1,500</text><line x1="46" x2="746" y1="67" y2="67" stroke="var(--track)"/><text x="40" y="71" text-anchor="end" font-size="11" fill="var(--mute)">2,000</text><line x1="46" x2="746" y1="12" y2="12" stroke="var(--track)"/><text x="40" y="16" text-anchor="end" font-size="11" fill="var(--mute)">2,500</text><text x="46" y="306" text-anchor="middle" font-size="11" fill="var(--mute)">2006</text><text x="120" y="306" text-anchor="middle" font-size="11" fill="var(--mute)">2008</text><text x="193" y="306" text-anchor="middle" font-size="11" fill="var(--mute)">2010</text><text x="267" y="306" text-anchor="middle" font-size="11" fill="var(--mute)">2012</text><text x="341" y="306" text-anchor="middle" font-size="11" fill="var(--mute)">2014</text><text x="414" y="306" text-anchor="middle" font-size="11" fill="var(--mute)">2016</text><text x="488" y="306" text-anchor="middle" font-size="11" fill="var(--mute)">2018</text><text x="562" y="306" text-anchor="middle" font-size="11" fill="var(--mute)">2020</text><text x="635" y="306" text-anchor="middle" font-size="11" fill="var(--mute)">2022</text><text x="709" y="306" text-anchor="middle" font-size="11" fill="var(--mute)">2024</text><line x1="562" x2="562" y1="12" y2="286" stroke="var(--mute)" stroke-dasharray="4 4"/><text x="567" y="22" font-size="11" fill="var(--mute)">2020</text><polyline fill="none" stroke="#5c6bc0" stroke-width="2.5" stroke-linejoin="round" points="46,50 83,69 120,61 157,72 193,64 230,59 267,39 304,81 341,88 378,73 414,66 451,58 488,50 525,42 562,100 599,87 635,82 672,90 709,88 746,100"/><polyline fill="none" stroke="#f4723c" stroke-width="2.5" stroke-linejoin="round" points="46,101 83,102 120,94 157,100 193,88 230,90 267,91 304,94 341,87 378,61 414,39 451,17 488,34 525,39 562,129 599,76 635,56 672,78 709,69 746,63"/><polyline fill="none" stroke="#a63fc4" stroke-width="2.5" stroke-linejoin="round" points="46,124 83,146 120,144 157,146 193,144 230,135 267,130 304,135 341,147 378,136 414,144 451,124 488,116 525,109 562,162 599,136 635,118 672,115 709,89 746,81"/><polyline fill="none" stroke="#2196f3" stroke-width="2.5" stroke-linejoin="round" points="46,152 83,153 120,170 157,160 193,150 230,152 267,145 304,160 341,131 378,130 414,124 451,134 488,111 525,118 562,133 599,133 635,130 672,113 709,106 746,121"/><polyline fill="none" stroke="#ec4899" stroke-width="2.5" stroke-linejoin="round" points="46,260 83,261 120,262 157,261 193,261 230,262 267,264 304,264 341,260 378,261 414,260 451,258 488,255 525,259 562,265 599,260 635,260 672,254 709,256 746,258"/></svg><div style="display:flex;flex-wrap:wrap;gap:6px 16px;font-size:12px;margin:8px 0 12px"><span><i style="display:inline-block;width:14px;height:4px;border-radius:2px;background:#5c6bc0;vertical-align:middle;margin-right:6px"></i>Brooklyn</span><span><i style="display:inline-block;width:14px;height:4px;border-radius:2px;background:#f4723c;vertical-align:middle;margin-right:6px"></i>Manhattan</span><span><i style="display:inline-block;width:14px;height:4px;border-radius:2px;background:#a63fc4;vertical-align:middle;margin-right:6px"></i>Queens</span><span><i style="display:inline-block;width:14px;height:4px;border-radius:2px;background:#2196f3;vertical-align:middle;margin-right:6px"></i>Bronx</span><span><i style="display:inline-block;width:14px;height:4px;border-radius:2px;background:#ec4899;vertical-align:middle;margin-right:6px"></i>Staten Island</span></div>
+<div class="note"><span><b>Brooklyn</b> started highest, near 2,150 in 2006, and has fallen since 2019. <b>Manhattan</b> peaked near 2,450 in 2017. <b>2020 saw a drop everywhere</b> (Manhattan to about 1,450, Queens to about 1,130), followed by a rebound. <b>Queens</b> has climbed steadily since 2021 and now sits near Brooklyn. <b>Staten Island</b> stays flat at roughly 200–300 per year.</span></div>
+</section>
+
+<section><h2>Top ZIP codes / neighborhoods</h2>
+<p class="sub">Total complaints, 2006–2025 (first 13 rows of the table)</p>
+<div class="row"><span>10001 Chelsea–Hudson Yards</span><div class="t"><i style="width:100%"></i></div><em>4,367</em></div>
+<div class="row"><span>11208 East New York (N)</span><div class="t"><i style="width:95%"></i></div><em>4,151</em></div>
+<div class="row"><span>11373 Elmhurst</span><div class="t"><i style="width:67.4%"></i></div><em>2,944</em></div>
+<div class="row"><span>10452 Mount Eden–Claremont</span><div class="t"><i style="width:65.3%"></i></div><em>2,853</em></div>
+<div class="row"><span>11369 Jackson Heights</span><div class="t"><i style="width:65%"></i></div><em>2,839</em></div>
+<div class="row"><span>10010 Gramercy</span><div class="t"><i style="width:64.5%"></i></div><em>2,815</em></div>
+<div class="row"><span>10454 Mott Haven–Port Morris</span><div class="t"><i style="width:61.8%"></i></div><em>2,700</em></div>
+<div class="row"><span>10473 Soundview–Clason Pt</span><div class="t"><i style="width:60.9%"></i></div><em>2,658</em></div>
+<div class="row"><span>11212 Ocean Hill</span><div class="t"><i style="width:58.6%"></i></div><em>2,558</em></div>
+<div class="row"><span>10467 Norwood</span><div class="t"><i style="width:56.5%"></i></div><em>2,466</em></div>
+<div class="row"><span>10466 Wakefield–Woodlawn</span><div class="t"><i style="width:56.4%"></i></div><em>2,463</em></div>
+<div class="row"><span>11226 East Flatbush–Erasmus</span><div class="t"><i style="width:56.1%"></i></div><em>2,448</em></div>
+<div class="row"><span>11103 Astoria (Central)</span><div class="t"><i style="width:55.7%"></i></div><em>2,432</em></div>
+<div class="row"><span>10457 Mount Hope</span><div class="t"><i style="width:54.8%"></i></div><em>2,391</em></div>
+</section>
+
+<section><h2>Complaints by offense type</h2>
+<p class="sub">Top 11 offense descriptions, 2006–2025</p>
+<div class="row"><span>Sexual Abuse 3,2</span><div class="t"><i style="width:100%"></i></div><em>63,101</em></div>
+<div class="row"><span>Rape 1</span><div class="t"><i style="width:30.6%"></i></div><em>19,301</em></div>
+<div class="row"><span>Lewdness, Public</span><div class="t"><i style="width:25.8%"></i></div><em>16,303</em></div>
+<div class="row"><span>Sexual Abuse</span><div class="t"><i style="width:12.1%"></i></div><em>7,664</em></div>
+<div class="row"><span>Sodomy 1</span><div class="t"><i style="width:10.6%"></i></div><em>6,684</em></div>
+<div class="row"><span>Sexual Misconduct</span><div class="t"><i style="width:9.9%"></i></div><em>6,235</em></div>
+<div class="row"><span>Rape 3</span><div class="t"><i style="width:8.2%"></i></div><em>5,156</em></div>
+<div class="row"><span>Aggravated Sexual Abuse</span><div class="t"><i style="width:6.6%"></i></div><em>4,168</em></div>
+<div class="row"><span>Rape 1, Attempt</span><div class="t"><i style="width:4.9%"></i></div><em>3,091</em></div>
+<div class="row"><span>Obscene Material (under 17)</span><div class="t"><i style="width:4.2%"></i></div><em>2,659</em></div>
+<div class="row"><span>Rape 2</span><div class="t"><i style="width:4.1%"></i></div><em>2,559</em></div>
+</section>
+
+<section><h2>Key takeaways</h2>
+<div class="note"><span>• About 5 in 6 victims are female; about 1 in 14 are male.<br>
+• Two-thirds of suspects are male, and nearly a quarter have no sex recorded.<br>
+• Queens is the only large borough with growth since 2019; Brooklyn fell the most.<br>
+• Chelsea–Hudson Yards and East New York (North) lead all ZIP codes.<br>
+• “Sexual Abuse 3,2” alone makes up about 44% of complaints.</span></div>
+</section>
+<footer>Source: Power BI dashboard. Trend values are approximate readings from the chart; E+D and U+F shares are derived from the remainder.</footer>
+</div></body></html>
